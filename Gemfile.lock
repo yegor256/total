@@ -40,7 +40,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
@@ -100,7 +100,7 @@ DEPENDENCIES
   mutex_m (~> 0.3)
   ostruct (~> 0.6)
   rake (~> 13.4.0)
-  rdoc (~> 8.1.0)
+  rdoc (~> 8.2.0)
   rubocop (~> 1.93.0)
   rubocop-elegant (~> 0.5)
   rubocop-minitest (~> 0.38)
